@@ -1,0 +1,27 @@
+dashboard:
+  auto_refresh: false
+  default_days: 90
+  title: Metal Intelligence
+database:
+  path: metal_prices.db
+  type: sqlite
+metals:
+  market_close: '17:00'
+  market_open: 08:00
+  mid_day: '12:30'
+  refresh_interval_minutes: 30
+  tickers:
+    Aluminium Alloy Cash: P1.C
+    Aluminium HG - LME: Q8.F
+    Aluminium HG 3M Cash: P4.C
+    Aluminium HG Cash: P3.C
+    Copper Grade A Jul 2034: O9N34.F
+    Lead PIG - LME: R0.F
+    Lead PIG Apr 2030: R0J30.F
+    Lead PIG Dec 2026: R0Z26.F
+    Lead PIG Official Cash: R9.C
+    Steel HRC N America Apr 2026: V5J26.F
+    Steel HRC N America Nov 2026: V5X26.F
+    Steel Scrap India May 2027: H-K27.F
+    Steel Scrap Taiwan Mar 2027: G-H27.F
+    Steel Scrap Taiwan May 2027: G-K27.F
